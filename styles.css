@@ -24,7 +24,7 @@ body {
 .image-row {
   display: flex;
   justify-content: center;
-  gap: 50px;
+  gap: 50px, 50px;
 }
 
 .image-row img {
