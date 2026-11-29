@@ -23,10 +23,10 @@ body {
 
 .image-row {
   display: flex;
-  gap: 50px 100px; 
+  justify-content: center;
+  gap: 50px;
 }
 
 .image-row img {
   width: 100%;
-  margin-left: 200px;
 }
