@@ -23,13 +23,12 @@ body {
 
 .image-row {
   display: flex;
-  gap: 15px; /* Adds space between the images */
+  gap: 100px; /* Adds space between the images */
 }
 
 .image-row img {
   width: 100%;
-  flex: 1; /* Makes all three images take up equal width */
-  object-fit: cover; /* Prevents image distortion if you set a fixed height */
+  margin-left: 200px;
 }
 
 .grid-container {
