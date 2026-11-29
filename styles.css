@@ -23,7 +23,8 @@ body {
 
 .image-row {
   display: flex;
-  gap: 100px; /* Adds space between the images */
+  gap: 100px; 
+  align-items: center;
 }
 
 .image-row img {
