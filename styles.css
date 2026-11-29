@@ -10,14 +10,9 @@ body {
 }
 
 .content-text {
-    margin: 50px 0 20px 0;
+    margin: 50px 100px 20px 0;
     font-weight: 300;
-    color: #888;
-}
-
-.header .pure-menu {
-    border-bottom-color: black;
-    border-radius: 0;
+    color: #111;
 }
 
 .pure-menu-link {
@@ -25,7 +20,7 @@ body {
 }
 
 .pure-menu-image {
-    height:50px;
+    height:100px;
 }
 
 .post {
