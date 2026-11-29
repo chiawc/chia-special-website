@@ -15,23 +15,6 @@ body {
     color: #111;
 }
 
-.pure-menu-link {
-    padding: 1em .7em;
-}
-
-.pure-menu-image {
-    height:400px;
-}
-
-.post {
-    padding-bottom: 2em;
-}
-
-.pure-img-responsive {
-    max-width: 100%;
-    height: auto;
-}
-
 .grid-container {
   display: grid; 
   grid-template-columns: 1fr, 1fr;
