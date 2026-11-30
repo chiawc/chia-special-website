@@ -38,3 +38,9 @@ body {
 .pure-g {
     place-items: center
 }
+
+.grid-container {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
