@@ -34,3 +34,7 @@ body {
 .image-row img {
   width: 100%;
 }
+
+.pure-g {
+    place-items: center
+}
