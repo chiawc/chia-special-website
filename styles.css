@@ -41,7 +41,6 @@ body {
 
 .grid-container {
   display: grid;
-  place-items: center;
-  height: 100vh;
+  place-items: center; 
   padding: 10px
 }
