@@ -39,6 +39,10 @@ body {
     place-items: center
 }
 
+.pure-u-1-2 {
+    padding: 20px
+}
+
 .grid-container {
   display: grid;
   place-items: center; 
