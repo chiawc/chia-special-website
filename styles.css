@@ -39,6 +39,11 @@ body {
     place-items: center
 }
 
+.chia-photo {
+    width: 550px !important;
+    height: 600px !important;
+}
+
 .pure-u-1-2 {
     padding: 20px
 }
