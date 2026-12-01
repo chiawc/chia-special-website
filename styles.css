@@ -120,3 +120,6 @@ artworks {
         max-width: 100%;
       }
     }
+.first-line-indent {
+    text-indent: 40px;
+  }
